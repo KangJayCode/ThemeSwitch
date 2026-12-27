@@ -1,0 +1,98 @@
+{
+  "version": "1.0.0",
+  "checks": [
+    {
+      "name": "tray registration",
+      "passed": true,
+      "detail": {
+        "window": 852006,
+        "stateBits": 35
+      }
+    },
+    {
+      "name": "process metrics available",
+      "passed": true
+    },
+    {
+      "name": "single instance",
+      "passed": true
+    },
+    {
+      "name": "light applies to system and applications",
+      "passed": true
+    },
+    {
+      "name": "dark applies to system and applications",
+      "passed": true
+    },
+    {
+      "name": "external mixed mode tracked without broadcast",
+      "passed": true,
+      "detail": {
+        "bits": 39
+      }
+    },
+    {
+      "name": "external dark mode tracked without polling",
+      "passed": true
+    },
+    {
+      "name": "double selection toggles once",
+      "passed": true
+    },
+    {
+      "name": "keyboard activation",
+      "passed": true
+    },
+    {
+      "name": "repeated TaskbarCreated recovery branch",
+      "passed": true
+    },
+    {
+      "name": "80 external changes do not leak handles or GDI icons",
+      "passed": true,
+      "detail": {
+        "before": {
+          "handles": 135,
+          "gdi": 13,
+          "user": 6,
+          "workingSetBytes": 10686464,
+          "privateBytes": 1695744
+        },
+        "after": {
+          "handles": 135,
+          "gdi": 13,
+          "user": 6,
+          "workingSetBytes": 10690560,
+          "privateBytes": 1695744
+        }
+      }
+    },
+    {
+      "name": "idle CPU below 1 percent of one core",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "startup remains off by default",
+      "passed": true
+    }
+  ],
+  "idleCpuPercentOneCore": 0.0,
+  "process": {
+    "handles": 135,
+    "gdi": 13,
+    "user": 6,
+    "workingSetBytes": 10690560,
+    "privateBytes": 1695744
+  },
+  "pid": 11668,
+  "trayRect": {
+    "hresult": 0,
+    "left": 3377,
+    "top": 2088,
+    "right": 3425,
+    "bottom": 2160
+  },
+  "restoredOriginalTheme": true
+}

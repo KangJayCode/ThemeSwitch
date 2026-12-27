@@ -1,0 +1,19 @@
+# Local compiler cache and intermediate files
+/build/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.res
+
+# Built artifact (the executable is distributed through Releases)
+/ThemeSwitch.exe
+/dist/
+
+# Editor and OS files
+*.user
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db

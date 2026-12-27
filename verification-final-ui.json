@@ -1,0 +1,69 @@
+{
+  "pid": 11668,
+  "window": 852006,
+  "realDoubleClick": {
+    "name": "real double-click toggles once",
+    "passed": true,
+    "observedTheme": [
+      1,
+      1
+    ],
+    "stateBits": 47
+  },
+  "checks": [],
+  "realRightClick": {
+    "passed": true,
+    "menuPidRequired": 11668,
+    "observedMenus": [
+      {
+        "hwnd": 656870,
+        "pid": 11668
+      }
+    ],
+    "rect": [
+      3521,
+      2088,
+      3569,
+      2160
+    ],
+    "labels": [
+      "切换深浅色(&T)",
+      "浅色(&L)",
+      "深色(&D)",
+      "开机启动(&S)",
+      "Windows 颜色设置(&C)",
+      "关于(&A)",
+      "退出(&X)"
+    ]
+  },
+  "fallbackMenu": {
+    "passed": true,
+    "ownerPid": 11668,
+    "labels": [
+      "切换深浅色(&T)",
+      "浅色(&L)",
+      "深色(&D)",
+      "开机启动(&S)",
+      "Windows 颜色设置(&C)",
+      "关于(&A)",
+      "退出(&X)"
+    ],
+    "screenshot": "assets/menu-dark.png",
+    "source": "PostMessage WM_CONTEXTMENU via tray callback"
+  },
+  "startupMenu": {
+    "passed": true,
+    "enabledCommand": "\"C:\\Users\\Kang\\AppData\\Local\\Programs\\ThemeSwitch\\ThemeSwitch.exe\"",
+    "disabledEntryAbsent": true,
+    "input": "Actual S key on application-owned native menu; popup opened via callback"
+  },
+  "restoredOriginalTheme": true,
+  "finalTheme": [
+    0,
+    0
+  ],
+  "restoredStartup": true,
+  "startupEntryAbsent": true,
+  "toolLeftRunning": true,
+  "finalStateBits": 35
+}
